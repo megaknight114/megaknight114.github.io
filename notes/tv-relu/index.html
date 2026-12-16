@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>From Total Variation Regularization to Finite ReLU Networks | Zonghuan Xu</title>
+    <meta name="description" content="With n observations and a penalty on changes in slope, why do n − 2 ReLU units and an affine term suffice for an optimal fit?" />
+    <meta name="author" content="Zonghuan Xu" />
+    <link rel="canonical" href="https://megaknight114.github.io/notes/tv-relu/" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../notes.css" />
+    <script src="../demo.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-title" href="../../">Zonghuan Xu</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../../#about">about</a>
+        <a href="../../#publications">publications</a>
+        <a href="../../#notes">notes</a>
+        <a href="../../#essays">essays</a>
+      </nav>
+    </header>
+    <main class="page essay-page">
+      <header class="essay-header">
+        <p class="essay-meta">Mathematical notes · Fall 2026</p>
+        <h1>From Total Variation Regularization to Finite ReLU Networks</h1>
+        <p class="essay-deck">With <i>n</i> observations and a penalty on changes in slope, why do <i>n</i> − 2 ReLU units and an affine term suffice for an optimal fit?</p>
+        <div class="essay-controls links">
+          <a href="../../assets/notes/tv-relu.pdf">Read the full note (PDF, 4 pages)</a>
+          <a href="#example">Try the example ↓</a>
+        </div>
+      </header>
+      <article class="essay-article">
+        <p>Start with three observations. The first and last have height zero, and the middle one has height one. Joining them exactly takes a single corner. Fitting them with a horizontal line removes the corner but leaves a larger error. How much should a change in slope cost before we give up the corner?</p>
+        <figure class="experiment" id="example" data-model="relu">
+          <figcaption>Three observations, one possible corner</figcaption>
+          <svg viewBox="0 0 360 168" role="img" aria-labelledby="plot-title plot-desc">
+            <title id="plot-title">A regularized piecewise linear fit</title>
+            <desc id="plot-desc">The fitted line flattens as the penalty grows.</desc>
+            <path class="grid" d="M38 18H330M38 78H330M38 138H330M184 18V138" />
+            <g text-anchor="end"><text x="26" y="22">1</text><text x="26" y="82">½</text><text x="26" y="142">0</text></g>
+            <g text-anchor="middle"><text x="38" y="158">−1</text><text x="184" y="158">0</text><text x="330" y="158">1</text></g>
+            <path class="fit" d="M38 126L184 42L330 126" />
+            <g class="samples"><circle cx="38" cy="138" r="4"/><circle cx="184" cy="18" r="4"/><circle cx="330" cy="138" r="4"/></g>
+          </svg>
+          <div class="legend">Black dots show the data. The blue line shows the fit.</div>
+          <div class="readout"><label for="penalty">Penalty λ</label><output for="penalty">0.10</output></div>
+          <input id="penalty" type="range" min="0.01" max="0.5" step="0.01" value="0.1" />
+          <div class="result" aria-live="polite">Slope jump −1.40 · One corner</div>
+        </figure>
+        <p>With half the sum of squared errors as the data term, the corner disappears at <i>λ</i> = 1/3. From then on the best constant fit, the mean of the observations, wins. The full note derives this threshold on page 4.</p>
+        <h2>How a change in slope becomes a neuron</h2>
+        <p>The function <i>x</i> ↦ max(<i>x</i> − <i>t</i>, 0) changes slope exactly once, at <i>t</i>. Its second derivative in the sense of distributions is a unit point mass there. This gives us a way to charge the same price for a gradual bend and a sudden turn of the same magnitude.</p>
+        <p>We minimize squared fitting error plus <i>λ</i> times the total variation of the second derivative. A curve is specified by its curvature measure together with a free intercept and slope. If the measure is a sum of point masses, integrating twice produces a finite sum of shifted ReLUs plus an affine function.</p>
+        <h2>Where the width bound comes from</h2>
+        <p>Suppose an extreme minimizer has curvature on at least <i>n</i> − 1 disjoint pieces. Vary their weights along with the intercept and slope. That gives <i>n</i> + 1 parameters but only <i>n</i> fitted values to preserve. Some nonzero perturbation leaves every fitted value unchanged.</p>
+        <p>For small perturbations in either direction, the penalty varies linearly. Optimality forces that line to be flat. We would then have two different minimizers with the original one as their midpoint, contradicting extremality. At most <i>n</i> − 2 knots remain.</p>
+        <p>This is a one-dimensional case of the <a href="https://arxiv.org/abs/1603.01427">generalized total variation representer theorem</a>. The <a href="../../assets/notes/tv-relu.pdf#page=2">proof in the note</a> also explains why an extreme minimizer exists.</p>
+
+      </article>
+      <p class="essay-end">Zonghuan Xu · Adapted from a MAT436 essay at the University of Toronto. Generative AI assisted with mathematical discussion, literature searches, drafting and editing.</p>
+      <div class="links">
+        <a href="../../#notes">All mathematical notes</a>
+        <a href="../spectrum-index/">Spectrum and Index in Time Series Analysis →</a>
+      </div>
+    </main>
+    <footer class="footer">
+      <span>© 2026 Zonghuan Xu</span>
+    </footer>
+    <script src="script.js"></script>
+    <!-- Cloudflare Web Analytics -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a31bc1c9d81e4dffaa8da933b2d5972a"}'></script>
+    <!-- End Cloudflare Web Analytics -->
+  </body>
+</html>

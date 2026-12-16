@@ -1,0 +1,35 @@
+.essay-header h1 { text-wrap: balance; }
+.essay-article h2 { text-transform: none; }
+.essay-article .formula {
+  font-size: 1.35em;
+  text-align: center;
+  padding-bottom: 1em;
+}
+.experiment {
+  margin: 2em 0;
+  padding: 1.4rem clamp(1rem, 5vw, 2.25rem);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: #f7f9fb;
+  font: 0.94rem/1.5 var(--sans);
+  font-variant-numeric: tabular-nums;
+  scroll-margin-top: 125px;
+}
+.experiment figcaption { font-size: 1.06rem; font-weight: 600; }
+.experiment svg { display: block; width: 100%; max-width: 455px; margin: 16px auto 8px; }
+.experiment text { font-size: 12px; fill: #3f5364; }
+.experiment .label-lost { font-weight: 600; fill: var(--accent); }
+.grid { stroke: #ccd5de; fill: none; }
+.samples { fill: #222; }
+.fit { fill: none; stroke: var(--accent); stroke-width: 2.8; stroke-linejoin: round; }
+.legend { font-size: .85rem; color: #495967; text-align: center; }
+.readout { display: flex; justify-content: space-between; margin: 1.25rem 0 .15rem; }
+.readout label, .readout output { font-weight: 600; }
+.readout output { color: var(--accent); }
+.experiment input { width: 100%; height: 28px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+.result { font-size: .9rem; color: var(--accent); }
+@media(max-width: 440px) {
+  .experiment { margin-inline: -10px; }
+  .essay-header h1 { font-size: 1.92rem; }
+  .experiment text { font-size: 14px; }
+}
