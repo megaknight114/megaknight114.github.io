@@ -110,3 +110,28 @@ section:not(.intro){margin-bottom:46px}.paper{gap:6px}.refs{text-align:left;disp
 .paperpdf{font-size:14px}.credit{margin-bottom:10px}
 }
 #notes{margin-top:0}#notes a{margin:0 0 14px}#essays .essay:first-of-type{padding-top:0}
+
+#research .sect .author-key{margin-left:auto;font-size:13px}
+#research .sect a{margin-left:14px}
+.feature .credit{margin:9px 0 0}
+.credit .authors{font-size:15px;line-height:1.48;color:var(--ink);text-wrap:balance}
+.authors span,.authors strong{white-space:nowrap}
+.authors strong{font-weight:700}
+.authors sup{font-size:.8em;line-height:0;vertical-align:.23em}
+.research-meta{margin-top:4px;line-height:1.45;text-wrap:pretty}
+@media(min-width:761px){
+ @supports(grid-template-rows:subgrid){
+  .pair{row-gap:0}
+  .pair article{display:grid;grid-row:span 6;grid-template-rows:subgrid}
+  .pair .credit{display:contents}
+  .pair .research-meta{margin-bottom:14px}
+ }
+}
+@media(max-width:760px){
+ #research .sect{display:grid;grid-template-columns:1fr auto;gap:3px 8px}
+ #research .sect .author-key{grid-row:2;grid-column:1/-1;margin:0;font-size:12px}
+ #research .sect a{margin:0}
+ .feature .credit{margin-top:7px}
+ .credit .authors{font-size:14px}
+ .research-meta{font-size:13px}
+}
