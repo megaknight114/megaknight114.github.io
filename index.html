@@ -1,86 +1,106 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Zonghuan Xu</title>
-    <meta
-      name="description"
-      content="Zonghuan Xu is an undergraduate researcher at Fudan University working on machine learning theory, continual learning, trustworthy AI, and embodied AI."
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="site-title" href="#about">Zonghuan Xu</a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="#about">about</a>
-        <a href="#publications">publications</a>
-        <a href="#questions">questions</a>
-        <a href="#connect">connect</a>
-        <a href="#notes">notes</a>
-        <a href="#essays">essays</a>
-      </nav>
-    </header>
-
-    <main class="page">
-      <section id="about" class="about">
-        <div class="about-copy">
-          <h1>Zonghuan Xu</h1>
-          <p class="subtitle">
-            Fudan University, School of Mathematical Sciences.
-            B.S. in Mathematics and Applied Mathematics, Xianghui Plan, expected 2028.
-            Exchange student at the University of Toronto, St. George, Fall 2026.
-          </p>
-          <p class="contact-note">
-            Contact: <a href="mailto:2430XH10002@m.fudan.edu.cn">2430XH10002@m.fudan.edu.cn</a>
-          </p>
-          <p>
-            My research interests are machine learning theory, continual learning, trustworthy AI,
-            and embodied AI.
-          </p>
-          <p>
-            My current work studies training-time scaling in gradual adaptation, forgetting under task
-            distributions, VLA safety, and human-grounded LLM evaluation.
-          </p>
-        </div>
-
-        <div class="profile">
-          <img src="assets/portrait.jpg" alt="Zonghuan Xu portrait" />
-          <div class="profile-links">
-            <a href="assets/Zonghuan_Xu_Academic_CV.pdf?v=a1254c79ce1f">cv</a>
-            <a href="https://scholar.google.com/citations?user=beYykFsAAAAJ&amp;hl=en&amp;oi=ao">scholar</a>
-            <a href="https://orcid.org/0009-0006-6470-0438">orcid</a>
-            <a href="https://github.com/megaknight114">github</a>
-            <a href="https://arxiv.org/search/?query=Xu%2C+Zonghuan&amp;searchtype=author">arxiv</a>
-            <a href="https://openreview.net/profile?id=~Zonghuan_Xu1">openreview</a>
-            <a href="https://www.researchgate.net/profile/Zonghuan-Xu">researchgate</a>
-          </div>
-        </div>
-      </section>
-
-      <section id="publications" class="section">
-        <h2>publications</h2>
-        <p class="venue">* Corresponding author(s).</p>
-        <div class="publication-list">
-          <h3 class="publication-group-title">Conference Papers</h3>
-
-          <article class="publication">
-            <div>
-              <h3>DropVLA: An Action-Level Backdoor Attack on Vision-Language-Action Models</h3>
-              <p><strong>Xu, Z.</strong>, Li, J., Zhao, Y., Zheng, X.*, Ma, X.*, and Jiang, Y.-G.</p>
-              <p class="venue venue-accepted">Accepted at IROS 2026. arXiv:2510.10932.</p>
-              <div class="links">
-                <a href="https://arxiv.org/pdf/2510.10932">pdf</a>
-                <a href="https://arxiv.org/abs/2510.10932">arXiv</a>
-                <a href="https://github.com/megaknight114/DropVLA">code</a>
-                <button type="button" data-bibtex-toggle="bib-dropvla" aria-expanded="false" aria-controls="bib-dropvla">bibtex</button>
-              </div>
-              <div class="bibtex-panel" id="bib-dropvla" hidden>
-                <div class="bibtex-actions">
-                  <button type="button" data-copy-target="bibtex-dropvla">copy</button>
-                </div>
-                <pre><code id="bibtex-dropvla">@misc{xu2026dropvla,
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Zonghuan Xu · Research &amp; Writing</title><meta content="Zonghuan Xu, mathematics undergraduate at Fudan University. Research on learning dynamics, continual learning, trustworthy AI and embodied AI." name="description"/><link href="home.css" rel="stylesheet"/><link href="assets/mark.svg" rel="icon"/></head>
+<body id="about">
+<header><div class="wrap bar">
+<a class="brand" href="#about"><img alt="" height="37" src="assets/mark.svg" width="42"/>Zonghuan Xu</a>
+<nav><a href="#research">Research</a><a href="#publications">Publications</a><a href="#essays">Writing</a><a href="#connect">Contact</a><a class="cv" href="assets/Zonghuan_Xu_Academic_CV.pdf?v=6ecc633995fc">CV ↗</a></nav>
+</div></header>
+<main class="wrap">
+<section class="intro">
+<div class="bio"><h1>Hi, I’m <em>Zonghuan.</em></h1>
+<p>I’m a mathematics undergraduate at Fudan University. I spent the fall of 2026 at the University of Toronto.</p>
+<p>At heart, I’m curious about <strong>how intelligence works</strong>. How do intelligent systems acquire, organize, use, and develop their abilities?</p>
+<p>My current interests span machine learning theory, continual learning, trustworthy AI, and embodied AI. I use theory and experiments to uncover the mechanisms behind what I observe and put those insights to work in better systems.</p>
+<p>Sometimes learning a new skill gives me ideas about AI. Other times, studying AI changes how I understand myself.</p><p>I occasionally write about things that fascinate me, from <a href="essays/can-intelligence-grow-from-within/index.html">whether intelligence can grow from within</a> to <a href="essays/the-big-hall-theory-of-badminton/index.html">why some badminton halls feel slower than others</a>.</p>
+<div class="social"><a href="mailto:2430XH10002@m.fudan.edu.cn"><svg viewbox="0 0 20 18"><rect height="14" rx="2" width="18" x="1" y="2"></rect><path d="M2 4l8 6 8-6"></path></svg>Email</a><a href="https://scholar.google.com/citations?user=beYykFsAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar ↗</a><a href="https://github.com/megaknight114">GitHub ↗</a><a href="assets/Zonghuan_Xu_Academic_CV.pdf?v=6ecc633995fc">CV ↗</a></div></div>
+<figure class="portrait"><img alt="Zonghuan Xu" class="photo" src="assets/portrait.jpg"/><img alt="" class="paths" src="assets/flight.svg"/></figure>
+</section>
+<section id="research">
+<div class="sect"><h2>Selected Research</h2><a href="#publications">All papers ↓</a></div>
+<article class="feature">
+<div class="paperhead"><h3>An Inverse Scaling Law for Optimal Training Time in Sequential Learning</h3><a class="paperpdf" href="assets/papers/inverse-scaling-law.pdf">PDF ↗</a></div>
+<div class="movie" data-movie="">
+<video aria-label="An inverse scaling law for training time, from linear geometry to LIBERO experiments" controls="" loop="" muted="" playsinline="" poster="assets/films/scaling.jpg" preload="metadata" src="assets/films/scaling.mp4"></video>
+<div class="controls" hidden=""><button aria-label="Play" class="toggle"><svg viewbox="0 0 24 24"><path class="play" d="M6 3 21 12 6 21Z"></path><path class="pause" d="M5 4h5v16H5zm9 0h5v16h-5z"></path></svg></button>
+<span class="time">0:00 / 1:02</span><input aria-label="Seek video" max="100" min="0" step=".01" type="range" value="0"/>
+<button aria-label="Full screen" class="expand"><svg viewbox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5" fill="none" stroke="currentColor" stroke-width="2"></path></svg></button></div></div>
+<div class="story"><div>
+<p>Granularity is a fundamental design choice in machine learning. It can govern how densely we sample a robot’s trajectory, how frequently we update a model as new data arrive, or how many intermediate tasks we introduce in a curriculum. At a finer granularity, the same learning process unfolds over more stages, each offering a new opportunity to learn but potentially less new information.</p>
+<p><strong>How long should the model train at each stage before moving on to maximize final performance?</strong></p>
+<p>We find that the optimal training time per stage scales inversely with the number of stages. In linear models, we show how tracking a moving solution space too closely can change the direction of the error vector while barely reducing its length.</p></div>
+<div><p>We establish inverse scaling for a broad class of learning processes without prescribing a particular model architecture, training objective, evaluation metric, or optimizer.</p>
+<p><strong>We brought the theory to LIBERO, a robot learning benchmark.</strong> The generality of our theory allows us to <strong>prove both inverse scaling and budget transfer directly on all 40 LIBERO tasks</strong> when fine-tuning a linear action head on frozen features. Across all four suites, transferring the total training budget from 64 to 512 stages yields test losses within 0.12% of retuning.</p>
+<p>Experiments with nonlinear models on rotated images and LIBERO yield scaling exponents between 0.93 and 1.03 at small learning rates, close to the theoretical value of 1.</p></div></div>
+</article>
+<div class="pair"><article><div class="movie" data-movie="">
+<video aria-label="DropVLA. Concept illustrations, simulated manipulation and real robot experiments" controls="" loop="" muted="" playsinline="" poster="assets/films/dropvla.jpg" preload="metadata" src="assets/films/dropvla.mp4"></video>
+<div class="controls" hidden=""><button aria-label="Play" class="toggle"><svg viewbox="0 0 24 24"><path class="play" d="M6 3 21 12 6 21Z"></path><path class="pause" d="M5 4h5v16H5zm9 0h5v16h-5z"></path></svg></button>
+<span class="time">0:00 / 1:00</span><input aria-label="Seek video" max="100" min="0" step=".01" type="range" value="0"/>
+<button aria-label="Full screen" class="expand"><svg viewbox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5" fill="none" stroke="currentColor" stroke-width="2"></path></svg></button></div></div>
+<h3>DropVLA: An Action-Level Backdoor Attack on Vision-Language-Action Models</h3>
+<div class="credit">IROS 2026</div>
+<p>We identified a previously underexplored vulnerability in vision-language-action models and developed <strong>DropVLA, a framework for action-level backdoor attacks</strong>. It enables targeted manipulation of individual actions at chosen moments across different tasks through visual, linguistic, or multimodal triggers, while largely preserving normal task performance.</p>
+<div class="resources"><a href="assets/papers/dropvla-action-level-backdoor-xu-2026.pdf">PDF ↗</a><a href="https://github.com/megaknight114/DropVLA">Code ↗</a><a class="count" href="https://scholar.google.com/citations?user=beYykFsAAAAJ&amp;hl=en&amp;oi=ao" title="Google Scholar, December 2026">34 citations <small>· Scholar, Dec 2026</small></a></div></article>
+<article>
+<a aria-label="Enlarge both panels of Figure 2" class="static" href="assets/figure2.png"><img alt="Figure 2a. Probe accuracy predicts success in approaching the instructed object across backbones and read depths, with a correlation of 0.91." src="assets/probe.png"/></a>
+<h3>What the Action Expert Can See: Predicting and Improving VLA Semantic Targeting</h3>
+<div class="credit">With Jasper Gerigk</div>
+<p>Can we predict how well a robot will follow an instruction before training its policy?</p>
+<p>We found that the information accessible to the action expert strongly predicts semantic targeting performance. Guided by this understanding, we improved full-task success on InstructMove from 0.4% to 40.0% under the same training budget.</p>
+<div class="resources"><a href="assets/figure2.png">View Figure 2 ↗</a></div>
+</article></div></section>
+<section id="questions"><div class="sect"><h2>Current Questions</h2></div>
+<div class="qgrid"><article class="research-question">
+<h3>Learning Across Three Timescales</h3>
+<p>
+              I am interested in learning across ordinary, continual, and
+              meta-learning timescales, and in what these levels may reveal about the
+              efficiency gap between human and machine learning.
+            </p>
+</article><article class="research-question">
+<h3>Human–AI Co-evolution and Alignment</h3>
+<div class="question-body">
+<p>
+              I am interested in bidirectional alignment between humans and AI,
+              particularly as AI becomes part of human memory, reasoning, and decision-making.
+              How can we design systems that support this co-evolution while treating
+              identity continuity and human agency as alignment objectives?
+            </p>
+<p class="question-source">
+                I explore this direction in my essay
+                <a href="essays/becoming-the-intelligence-we-build/index.html">Beyond Control: Becoming the Intelligence We Build</a>.
+              </p>
+</div>
+</article><article class="research-question">
+<h3>Understanding Humans as a Learnable Object</h3>
+<div class="question-body">
+<p>
+                I am interested in whether AI can develop a general and transferable understanding
+                of humans themselves.
+              </p>
+<p class="question-source">
+                An initial formulation of this question appears in my
+                <a href="https://openreview.net/forum?id=cnhqB8U1u8">position paper</a>.
+              </p>
+</div>
+</article><article class="research-question">
+<h3>Beyond Human Preference</h3>
+<p>
+              I am interested in how AI systems should be evaluated when human judgment is no
+              longer a sufficient universal measure of capability.
+            </p>
+</article></div></section>
+<section id="publications"><div class="sect"><h2>Publications &amp; manuscripts</h2><span>* Corresponding author</span></div><article class="paper"><div><h3><a href="assets/papers/inverse-scaling-law.pdf">An Inverse Scaling Law for Optimal Training Time in Sequential Learning</a></h3><p><strong>Xu, Z.*</strong> and Harish, K.</p></div><div class="refs"><span>Manuscript · 2026</span><div class="links"><a href="assets/papers/inverse-scaling-law.pdf">PDF</a></div></div></article><article class="paper"><div><h3><a href="assets/papers/dropvla-action-level-backdoor-xu-2026.pdf">DropVLA: An Action-Level Backdoor Attack on Vision-Language-Action Models</a></h3><p><strong>Xu, Z.</strong>, Li, J., Zhao, Y., Zheng, X.*, Ma, X.*, and Jiang, Y.-G.</p></div><div class="refs"><span>IROS · 2026</span><div class="links">
+<a href="assets/papers/dropvla-action-level-backdoor-xu-2026.pdf">PDF</a>
+<a href="https://arxiv.org/abs/2510.10932">arXiv</a>
+<a href="https://github.com/megaknight114/DropVLA">Code</a>
+<button aria-controls="bib-dropvla" aria-expanded="false" data-bibtex-toggle="bib-dropvla" type="button">BibTeX</button>
+</div></div><div class="bibtex-panel" hidden="" id="bib-dropvla">
+<div class="bibtex-actions">
+<button data-copy-target="bibtex-dropvla" type="button">copy</button>
+</div>
+<pre><code id="bibtex-dropvla">@misc{xu2026dropvla,
   title={{DropVLA}: An Action-Level Backdoor Attack on Vision-Language-Action Models},
   author={Xu, Zonghuan and Li, J. and Zhao, Y. and Zheng, X. and Ma, X. and Jiang, Y.-G.},
   year={2026},
@@ -89,53 +109,15 @@
   url={https://arxiv.org/abs/2510.10932},
   note={Accepted at IROS 2026}
 }</code></pre>
-              </div>
-            </div>
-          </article>
-
-          <h3 class="publication-group-title">Preprints</h3>
-
-          <article class="publication">
-            <div>
-              <h3>From Order to Distribution: An Exact Operator Framework for Forgetting in Continual Learning</h3>
-              <p><strong>Xu, Z.</strong> and Ma, X.*</p>
-              <p class="venue">Preprint, 2026. arXiv:2604.13460.</p>
-              <div class="links">
-                <a href="assets/papers/spectral-forgetting-continual-learning-xu-2026.pdf?v=20261011-v2">pdf</a>
-                <a href="https://arxiv.org/abs/2604.13460">arXiv</a>
-                <button type="button" data-bibtex-toggle="bib-spectral" aria-expanded="false" aria-controls="bib-spectral">bibtex</button>
-              </div>
-              <div class="bibtex-panel" id="bib-spectral" hidden>
-                <div class="bibtex-actions">
-                  <button type="button" data-copy-target="bibtex-spectral">copy</button>
-                </div>
-                <pre><code id="bibtex-spectral">@misc{xu2026spectralforgetting,
-  title={From Order to Distribution: An Exact Operator Framework for Forgetting in Continual Learning},
-  author={Xu, Zonghuan and Ma, X.},
-  year={2026},
-  eprint={2604.13460},
-  archivePrefix={arXiv},
-  url={https://arxiv.org/abs/2604.13460}
-}</code></pre>
-              </div>
-            </div>
-          </article>
-
-          <article class="publication">
-            <div>
-              <h3>The Sequential Price of Continual Learning</h3>
-              <p><strong>Xu, Z.</strong> and Ma, X.*</p>
-              <p class="venue">Preprint, 2026. arXiv:2609.29674.</p>
-              <div class="links">
-                <a href="https://arxiv.org/pdf/2609.29674">pdf</a>
-                <a href="https://arxiv.org/abs/2609.29674">arXiv</a>
-                <button type="button" data-bibtex-toggle="bib-sequential-price" aria-expanded="false" aria-controls="bib-sequential-price">bibtex</button>
-              </div>
-              <div class="bibtex-panel" id="bib-sequential-price" hidden>
-                <div class="bibtex-actions">
-                  <button type="button" data-copy-target="bibtex-sequential-price">copy</button>
-                </div>
-                <pre><code id="bibtex-sequential-price">@misc{xu2026sequentialprice,
+</div></article><article class="paper"><div><h3><a href="https://arxiv.org/pdf/2609.29674">The Sequential Price of Continual Learning</a></h3><p><strong>Xu, Z.</strong> and Ma, X.*</p></div><div class="refs"><span>Preprint · 2026</span><div class="links">
+<a href="https://arxiv.org/pdf/2609.29674">PDF</a>
+<a href="https://arxiv.org/abs/2609.29674">arXiv</a>
+<button aria-controls="bib-sequential-price" aria-expanded="false" data-bibtex-toggle="bib-sequential-price" type="button">BibTeX</button>
+</div></div><div class="bibtex-panel" hidden="" id="bib-sequential-price">
+<div class="bibtex-actions">
+<button data-copy-target="bibtex-sequential-price" type="button">copy</button>
+</div>
+<pre><code id="bibtex-sequential-price">@misc{xu2026sequentialprice,
   title={The Sequential Price of Continual Learning},
   author={Xu, Zonghuan and Ma, Xingjun},
   year={2026},
@@ -144,51 +126,31 @@
   primaryClass={cs.LG},
   url={https://arxiv.org/abs/2609.29674}
 }</code></pre>
-              </div>
-            </div>
-          </article>
-
-          <article class="publication">
-            <div>
-              <h3>Optimal Training-Time Scaling in Gradual Adaptation</h3>
-              <p><strong>Xu, Z.*</strong> and Harish, K.</p>
-              <p class="venue">Preprint, 2026. arXiv:2608.04927.</p>
-              <div class="links">
-                <a href="https://arxiv.org/pdf/2608.04927">pdf</a>
-                <a href="https://arxiv.org/abs/2608.04927">arXiv</a>
-                <button type="button" data-bibtex-toggle="bib-gradual-adaptation" aria-expanded="false" aria-controls="bib-gradual-adaptation">bibtex</button>
-              </div>
-              <div class="bibtex-panel" id="bib-gradual-adaptation" hidden>
-                <div class="bibtex-actions">
-                  <button type="button" data-copy-target="bibtex-gradual-adaptation">copy</button>
-                </div>
-                <pre><code id="bibtex-gradual-adaptation">@misc{xu2026gradualadaptation,
-  title={Optimal Training-Time Scaling in Gradual Adaptation},
-  author={Xu, Zonghuan and Harish, Krishna},
+</div></article><article class="paper"><div><h3><a href="assets/papers/spectral-forgetting-continual-learning-xu-2026.pdf">From Order to Distribution: An Exact Operator Framework for Forgetting in Continual Learning</a></h3><p><strong>Xu, Z.</strong> and Ma, X.*</p></div><div class="refs"><span>Preprint · 2026</span><div class="links">
+<a href="assets/papers/spectral-forgetting-continual-learning-xu-2026.pdf?v=20261011-v2">PDF</a>
+<a href="https://arxiv.org/abs/2604.13460">arXiv</a>
+<button aria-controls="bib-spectral" aria-expanded="false" data-bibtex-toggle="bib-spectral" type="button">BibTeX</button>
+</div></div><div class="bibtex-panel" hidden="" id="bib-spectral">
+<div class="bibtex-actions">
+<button data-copy-target="bibtex-spectral" type="button">copy</button>
+</div>
+<pre><code id="bibtex-spectral">@misc{xu2026spectralforgetting,
+  title={From Order to Distribution: An Exact Operator Framework for Forgetting in Continual Learning},
+  author={Xu, Zonghuan and Ma, X.},
   year={2026},
-  eprint={2608.04927},
+  eprint={2604.13460},
   archivePrefix={arXiv},
-  url={https://arxiv.org/abs/2608.04927}
+  url={https://arxiv.org/abs/2604.13460}
 }</code></pre>
-              </div>
-            </div>
-          </article>
-
-          <article class="publication">
-            <div>
-              <h3>Hypothesis Testing with Conditional Queries: Learnability and the Value of Interaction</h3>
-              <p><strong>Xu, Z.*</strong></p>
-              <p class="venue">Preprint, 2026. arXiv:2608.06262.</p>
-              <div class="links">
-                <a href="https://arxiv.org/pdf/2608.06262">pdf</a>
-                <a href="https://arxiv.org/abs/2608.06262">arXiv</a>
-                <button type="button" data-bibtex-toggle="bib-conditional-queries" aria-expanded="false" aria-controls="bib-conditional-queries">bibtex</button>
-              </div>
-              <div class="bibtex-panel" id="bib-conditional-queries" hidden>
-                <div class="bibtex-actions">
-                  <button type="button" data-copy-target="bibtex-conditional-queries">copy</button>
-                </div>
-                <pre><code id="bibtex-conditional-queries">@misc{xu2026conditionalqueries,
+</div></article><article class="paper"><div><h3><a href="https://arxiv.org/pdf/2608.06262">Hypothesis Testing with Conditional Queries: Learnability and the Value of Interaction</a></h3><p><strong>Xu, Z.*</strong></p></div><div class="refs"><span>Preprint · 2026</span><div class="links">
+<a href="https://arxiv.org/pdf/2608.06262">PDF</a>
+<a href="https://arxiv.org/abs/2608.06262">arXiv</a>
+<button aria-controls="bib-conditional-queries" aria-expanded="false" data-bibtex-toggle="bib-conditional-queries" type="button">BibTeX</button>
+</div></div><div class="bibtex-panel" hidden="" id="bib-conditional-queries">
+<div class="bibtex-actions">
+<button data-copy-target="bibtex-conditional-queries" type="button">copy</button>
+</div>
+<pre><code id="bibtex-conditional-queries">@misc{xu2026conditionalqueries,
   title={Hypothesis Testing with Conditional Queries: Learnability and the Value of Interaction},
   author={Xu, Zonghuan},
   year={2026},
@@ -196,25 +158,15 @@
   archivePrefix={arXiv},
   url={https://arxiv.org/abs/2608.06262}
 }</code></pre>
-              </div>
-            </div>
-          </article>
-
-          <article class="publication">
-            <div>
-              <h3>What Does a Sharing Question Add? Auditing LLM Survey Scores for Misinformation</h3>
-              <p><strong>Xu, Z.</strong>, Zheng, X., Wu, Y., and Ma, X.*</p>
-              <p class="venue">Preprint, 2026. arXiv:2604.06820.</p>
-              <div class="links">
-                <a href="assets/papers/human-grounded-disinformation-risk-xu-2026.pdf?v=20261011-v3">pdf</a>
-                <a href="https://arxiv.org/abs/2604.06820">arXiv</a>
-                <button type="button" data-bibtex-toggle="bib-disinformation" aria-expanded="false" aria-controls="bib-disinformation">bibtex</button>
-              </div>
-              <div class="bibtex-panel" id="bib-disinformation" hidden>
-                <div class="bibtex-actions">
-                  <button type="button" data-copy-target="bibtex-disinformation">copy</button>
-                </div>
-                <pre><code id="bibtex-disinformation">@misc{xu2026directprediction,
+</div></article><article class="paper"><div><h3><a href="assets/papers/human-grounded-disinformation-risk-xu-2026.pdf">What Does a Sharing Question Add? Auditing LLM Survey Scores for Misinformation</a></h3><p><strong>Xu, Z.</strong>, Zheng, X., Wu, Y., and Ma, X.*</p></div><div class="refs"><span>Preprint · 2026</span><div class="links">
+<a href="assets/papers/human-grounded-disinformation-risk-xu-2026.pdf?v=20261011-v3">PDF</a>
+<a href="https://arxiv.org/abs/2604.06820">arXiv</a>
+<button aria-controls="bib-disinformation" aria-expanded="false" data-bibtex-toggle="bib-disinformation" type="button">BibTeX</button>
+</div></div><div class="bibtex-panel" hidden="" id="bib-disinformation">
+<div class="bibtex-actions">
+<button data-copy-target="bibtex-disinformation" type="button">copy</button>
+</div>
+<pre><code id="bibtex-disinformation">@misc{xu2026directprediction,
   title={What Does a Sharing Question Add? Auditing {LLM} Survey Scores for Misinformation},
   author={Xu, Zonghuan and Zheng, X. and Wu, Y. and Ma, X.},
   year={2026},
@@ -222,25 +174,15 @@
   archivePrefix={arXiv},
   url={https://arxiv.org/abs/2604.06820}
 }</code></pre>
-              </div>
-            </div>
-          </article>
-
-          <article class="publication">
-            <div>
-              <h3>AttackVLA: Benchmarking Adversarial and Backdoor Attacks on Vision-Language-Action Models</h3>
-              <p>Li, J., Zhao, Y., Zheng, X., <strong>Xu, Z.</strong>, Li, Y., Ma, X.*, and Jiang, Y.-G.*</p>
-              <p class="venue">Preprint, 2025. arXiv:2511.12149.</p>
-              <div class="links">
-                <a href="assets/papers/attackvla-adversarial-backdoor-li-2025.pdf">pdf</a>
-                <a href="https://arxiv.org/abs/2511.12149">arXiv</a>
-                <button type="button" data-bibtex-toggle="bib-attackvla" aria-expanded="false" aria-controls="bib-attackvla">bibtex</button>
-              </div>
-              <div class="bibtex-panel" id="bib-attackvla" hidden>
-                <div class="bibtex-actions">
-                  <button type="button" data-copy-target="bibtex-attackvla">copy</button>
-                </div>
-                <pre><code id="bibtex-attackvla">@misc{li2025attackvla,
+</div></article><article class="paper"><div><h3><a href="assets/papers/attackvla-adversarial-backdoor-li-2025.pdf">AttackVLA: Benchmarking Adversarial and Backdoor Attacks on Vision-Language-Action Models</a></h3><p>Li, J., Zhao, Y., Zheng, X., <strong>Xu, Z.</strong>, Li, Y., Ma, X.*, and Jiang, Y.-G.*</p></div><div class="refs"><span>Preprint · 2025</span><div class="links">
+<a href="assets/papers/attackvla-adversarial-backdoor-li-2025.pdf">PDF</a>
+<a href="https://arxiv.org/abs/2511.12149">arXiv</a>
+<button aria-controls="bib-attackvla" aria-expanded="false" data-bibtex-toggle="bib-attackvla" type="button">BibTeX</button>
+</div></div><div class="bibtex-panel" hidden="" id="bib-attackvla">
+<div class="bibtex-actions">
+<button data-copy-target="bibtex-attackvla" type="button">copy</button>
+</div>
+<pre><code id="bibtex-attackvla">@misc{li2025attackvla,
   title={{AttackVLA}: Benchmarking Adversarial and Backdoor Attacks on Vision-Language-Action Models},
   author={Li, J. and Zhao, Y. and Zheng, X. and Xu, Zonghuan and Li, Y. and Ma, X. and Jiang, Y.-G.},
   year={2025},
@@ -248,28 +190,15 @@
   archivePrefix={arXiv},
   url={https://arxiv.org/abs/2511.12149}
 }</code></pre>
-              </div>
-            </div>
-          </article>
-
-          <h3 class="publication-group-title">Position Papers</h3>
-
-          <article class="publication">
-            <div>
-              <h3>Human Model: The Missing Piece Toward Trustworthy AGI</h3>
-              <p><strong>Xu, Z.</strong>, Ma, X.*, and Jiang, Y.-G.*</p>
-              <p class="venue">OpenReview Archive, 2026. Position paper.</p>
-              <p>On transferable human-state models and persistent context infrastructure for human-aware AI.</p>
-              <div class="links">
-                <a href="assets/papers/human-model-trustworthy-agi-xu-2026.pdf">pdf</a>
-                <a href="https://openreview.net/forum?id=cnhqB8U1u8">OpenReview</a>
-                <button type="button" data-bibtex-toggle="bib-human-model" aria-expanded="false" aria-controls="bib-human-model">bibtex</button>
-              </div>
-              <div class="bibtex-panel" id="bib-human-model" hidden>
-                <div class="bibtex-actions">
-                  <button type="button" data-copy-target="bibtex-human-model">copy</button>
-                </div>
-                <pre><code id="bibtex-human-model">@misc{xu2026humanmodel,
+</div></article><article class="paper"><div><h3><a href="assets/papers/human-model-trustworthy-agi-xu-2026.pdf">Human Model: The Missing Piece Toward Trustworthy AGI</a></h3><p><strong>Xu, Z.</strong>, Ma, X.*, and Jiang, Y.-G.*</p></div><div class="refs"><span>Position paper · 2026</span><div class="links">
+<a href="assets/papers/human-model-trustworthy-agi-xu-2026.pdf">PDF</a>
+<a href="https://openreview.net/forum?id=cnhqB8U1u8">OpenReview</a>
+<button aria-controls="bib-human-model" aria-expanded="false" data-bibtex-toggle="bib-human-model" type="button">BibTeX</button>
+</div></div><div class="bibtex-panel" hidden="" id="bib-human-model">
+<div class="bibtex-actions">
+<button data-copy-target="bibtex-human-model" type="button">copy</button>
+</div>
+<pre><code id="bibtex-human-model">@misc{xu2026humanmodel,
   title={{Human Model}: The Missing Piece Toward Trustworthy AGI},
   author={Xu, Zonghuan and Ma, Xingjun and Jiang, Yu-Gang},
   year={2026},
@@ -277,176 +206,14 @@
   howpublished={OpenReview Archive},
   url={https://openreview.net/forum?id=cnhqB8U1u8}
 }</code></pre>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
+</div></article></section>
+<section id="explore"><div class="sect"><h2>Explorations</h2></div><div class="split"><p>Some of my questions are still experiments, partial results, or ideas I’ve set aside. I keep the code and notes here.</p><div><details><summary>Loss of Plasticity in Neural Networks</summary><p>Studied how prior training affects the time required to learn new tasks. Analyzed differences between gradient descent and gradient flow, and explored optimization methods inspired by detailed balance. <a href="https://github.com/megaknight114/neural-plasticity-dynamics">GitHub ↗</a></p></details><details><summary>Language Model Pretraining Dynamics</summary><p>Investigated how predictably language models learn statistical structure during pretraining and explored whether gradients from smaller models can guide training more efficiently. <a href="https://github.com/megaknight114/language-model-pretraining-dynamics">GitHub ↗</a></p></details><details><summary>Recursive Self-Improvement</summary><p>Studied how models can improve through self-generated training data. Explored whether maximizing immediate learning gains can compromise long-term improvement, using mathematical reasoning and robotic manipulation tasks. <a href="https://github.com/megaknight114/recursive-self-improvement">GitHub ↗</a></p></details><details><summary>Eliciting Diverse Knowledge from Language Models</summary><p>Investigated how to extract knowledge that language models rarely generate spontaneously. Analyzed the sample complexity of targeted querying and explored strategies for generating diverse, complementary examples. <a href="https://github.com/megaknight114/eliciting-diverse-knowledge">GitHub ↗</a></p></details><details><summary>World Models for Reinforcement Learning</summary><p>Explored whether agents can make better decisions by directly incorporating predictions from a learned world model into their policies. Evaluated alternative architectures across 26 Atari games. <a href="https://github.com/megaknight114/atari-world-model-inputs">GitHub ↗</a></p></details><details><summary>Learning Robot Policies in Abstract World Models</summary><p>Developed an abstract environment that models scene dynamics and robot capabilities. Trained high-level policies through reinforcement learning in this environment and integrated them with pretrained VLA models for execution. <a href="https://github.com/megaknight114/abstract-world-models-for-robot-learning">GitHub ↗</a></p></details><details><summary>Autonomous Research Agents</summary><p>Investigated how AI agents can autonomously improve machine learning systems through iterative experimentation. Built an evaluation framework to measure research progress under varying computational budgets in robotic manipulation. <a href="https://github.com/megaknight114/autonomous-research-evaluation">GitHub ↗</a></p></details></div></div></section>
+<section id="essays"><div class="sect"><h2>Writing &amp; notes</h2></div>
+<div class="split"><div id="notes"><div class="kicker">Mathematical notes</div><a href="assets/notes/tv-relu.pdf">From Total Variation Regularization to Finite ReLU Networks ↗</a><a href="assets/notes/spectrum-index.pdf">Spectrum and Index in Time Series Analysis ↗</a></div>
+<div><div class="kicker">Essays</div><article class="essay"><h3><a href="essays/the-big-hall-theory-of-badminton/index.html">The Big Hall Theory of Badminton</a></h3><div>December 2026 <a href="assets/essays/the-big-hall-theory-of-badminton.pdf">PDF</a></div></article><article class="essay"><h3><a href="essays/becoming-the-intelligence-we-build/index.html">Beyond Control: Becoming the Intelligence We Build</a></h3><div>September 2026 <a href="assets/essays/becoming-the-intelligence-we-build.pdf">PDF</a></div></article><article class="essay"><h3><a href="essays/can-intelligence-grow-from-within/index.html">Can Intelligence Grow from Within?</a></h3><div>September 2026 <a href="assets/essays/can-intelligence-grow-from-within.pdf">PDF</a></div></article><article class="essay"><h3><a href="essays/badminton-probability-scale/index.html">Can Badminton Skill Be Put on a Probability Scale?</a></h3><div>August 2026 <a href="assets/essays/badminton-probability-scale.pdf">PDF</a></div></article><article class="essay"><h3><a href="essays/intellectual-honesty/index.html">Intellectual Honesty: The Scarce Capital of the AI Age</a></h3><div>August 2026 <a href="essays/intellectual-honesty/zh/index.html">阅读中文</a></div></article></div></div></section>
 
-      <section id="questions" class="section research-questions">
-        <h2>current questions</h2>
-        <div class="questions-intro">
-          <p>
-            The questions below reflect some of my current interests. My previous work has given me
-            experience in both <strong>theoretical</strong> and <strong>empirical research</strong>, and I am
-            interested in exploring these questions from either perspective.
-          </p>
-        </div>
-
-        <div class="question-list">
-          <article class="research-question">
-            <h3>1. Understanding Humans as a Learnable Object</h3>
-            <div class="question-body">
-              <p>
-                I am interested in whether AI can develop a <strong>general and transferable understanding
-                of humans themselves</strong>.
-              </p>
-              <p class="question-source">
-                An initial formulation of this question appears in my
-                <a href="https://openreview.net/forum?id=cnhqB8U1u8">position paper</a>.
-              </p>
-            </div>
-          </article>
-
-          <article class="research-question">
-            <h3>2. Beyond Human Preference</h3>
-            <p>
-              I am interested in how AI systems should be evaluated when <strong>human judgment</strong> is no
-              longer a sufficient universal measure of capability.
-            </p>
-          </article>
-
-          <article class="research-question">
-            <h3>3. Learning Across Three Timescales</h3>
-            <p>
-              I am interested in learning across <strong>ordinary</strong>, <strong>continual</strong>, and
-              <strong>meta-learning</strong> timescales, and in what these levels may reveal about the
-              efficiency gap between human and machine learning.
-            </p>
-          </article>
-
-          <article class="research-question">
-            <h3>4. Human–AI Co-evolution and Alignment</h3>
-            <div class="question-body">
-            <p>
-              I am interested in <strong>bidirectional alignment between humans and AI</strong>,
-              particularly as AI becomes part of human memory, reasoning, and decision-making.
-              How can we design systems that support this co-evolution while treating
-              <strong>identity continuity and human agency as alignment objectives</strong>?
-            </p>
-              <p class="question-source">
-                I explore this direction in my essay
-                <a href="essays/becoming-the-intelligence-we-build/">Beyond Control: Becoming the Intelligence We Build</a>.
-              </p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="long-term-direction" class="section">
-        <h2>long-term direction</h2>
-        <p class="direction-copy">
-          In the longer term, I hope to learn how to connect <strong>empirical research</strong>,
-          <strong>theory</strong>, and <strong>method design</strong> more closely, so that observations can
-          inform theory and theoretical understanding can eventually lead back to better methods.
-        </p>
-      </section>
-
-      <section id="connect" class="section">
-        <h2>connect</h2>
-        <ul class="connect-list">
-          <li>
-            <strong>Research collaboration.</strong> These questions may benefit from perspectives from
-            different areas of AI and related fields. If any of them connects with your interests or expertise,
-            and you think there may be something worth exploring together, I would be glad to hear from you.
-          </li>
-          <li>
-            <strong>PhD opportunities.</strong> I plan to apply for PhD programs beginning in
-            <strong>Fall 2028</strong> and would be glad to hear from potential advisors who see a broader
-            intellectual fit with my work.
-          </li>
-        </ul>
-      </section>
-
-      <section id="notes" class="section">
-        <h2>mathematical notes</h2>
-        <p><a href="assets/notes/tv-relu.pdf">From Total Variation Regularization to Finite ReLU Networks (PDF)</a></p>
-        <p><a href="assets/notes/spectrum-index.pdf">Spectrum and Index in Time Series Analysis (PDF)</a></p>
-      </section>
-
-      <section id="essays" class="section">
-        <h2>essays</h2>
-        <article class="essay-feature">
-          <p class="essay-kicker">Essay · December 2026</p>
-          <h3>
-            <a href="essays/the-big-hall-theory-of-badminton/">The Big Hall Theory of Badminton</a>
-          </h3>
-          <p class="essay-summary">On the shots I stopped playing and what it means to find my touch.</p>
-          <div class="links">
-            <a href="essays/the-big-hall-theory-of-badminton/">read essay</a>
-            <a href="assets/essays/the-big-hall-theory-of-badminton.pdf">download PDF</a>
-          </div>
-        </article>
-        <article class="essay-feature">
-          <p class="essay-kicker">Essay · September 2026</p>
-          <h3>
-            <a href="essays/becoming-the-intelligence-we-build/">Beyond Control: Becoming the Intelligence We Build</a>
-          </h3>
-          <p class="essay-summary">On bidirectional alignment, human transformation, and preserving identity as we become more capable intelligence.</p>
-          <div class="links">
-            <a href="essays/becoming-the-intelligence-we-build/">read essay</a>
-            <a href="assets/essays/becoming-the-intelligence-we-build.pdf">download PDF</a>
-          </div>
-        </article>
-        <article class="essay-feature">
-          <p class="essay-kicker">Essay · September 2026</p>
-          <h3>
-            <a href="essays/can-intelligence-grow-from-within/">Can Intelligence Grow from Within?</a>
-          </h3>
-          <p class="essay-summary">On recursive self-improvement, evolving evaluators, and whether intelligence can find its own direction.</p>
-          <div class="links">
-            <a href="essays/can-intelligence-grow-from-within/">read essay</a>
-            <a href="assets/essays/can-intelligence-grow-from-within.pdf">download PDF</a>
-          </div>
-        </article>
-        <article class="essay-feature">
-          <p class="essay-kicker">Essay · August 2026</p>
-          <h3>
-            <a href="essays/badminton-probability-scale/">Can Badminton Skill Be Put on a Probability Scale?</a>
-          </h3>
-          <p class="essay-summary">
-            A compact model linking multidimensional ability, match win probabilities,
-            and the rarity of elite performance.
-          </p>
-          <div class="links">
-            <a href="essays/badminton-probability-scale/">read essay</a>
-            <a href="assets/essays/badminton-probability-scale.pdf">download PDF</a>
-          </div>
-        </article>
-        <article class="essay-feature">
-          <p class="essay-kicker">Essay · August 2026</p>
-          <h3>
-            <a href="essays/intellectual-honesty/">Intellectual Honesty: The Scarce Capital of the AI Age</a>
-          </h3>
-          <p class="essay-summary">
-            As external intelligence grows cheaper, the limits of individuals and organizations
-            will increasingly depend on how much truth they can withstand.
-          </p>
-          <div class="links">
-            <a href="essays/intellectual-honesty/">read in English</a>
-            <a lang="zh-Hans" href="essays/intellectual-honesty/zh/">阅读中文</a>
-          </div>
-        </article>
-      </section>
-
-    </main>
-
-    <footer class="footer">
-      <span>© 2026 Zonghuan Xu</span>
-    </footer>
-    <script src="script.js"></script>
-    <!-- Cloudflare Web Analytics -->
-    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a31bc1c9d81e4dffaa8da933b2d5972a"}'></script>
-    <!-- End Cloudflare Web Analytics -->
-  </body>
-</html>
+<section id="connect"><div class="sect"><h2>Get in touch</h2><a href="#about">Back to top ↑</a></div><div class="split">
+<a href="mailto:2430XH10002@m.fudan.edu.cn">2430XH10002@m.fudan.edu.cn</a><div><p>I’d love to hear from you if we share a research question or you have an idea for a collaboration. I plan to start a PhD in fall 2028 and welcome conversations with potential advisors.</p><div class="resources"><a href="https://scholar.google.com/citations?user=beYykFsAAAAJ&amp;hl=en&amp;oi=ao">Scholar</a><a href="https://orcid.org/0009-0006-6470-0438">ORCID</a><a href="https://github.com/megaknight114">GitHub</a><a href="https://arxiv.org/search/?query=Xu%2C+Zonghuan&amp;searchtype=author">arXiv</a><a href="https://openreview.net/profile?id=~Zonghuan_Xu1">OpenReview</a><a href="https://www.researchgate.net/profile/Zonghuan-Xu">ResearchGate</a></div></div></div></section>
+</main><footer class="wrap">© 2026 Zonghuan Xu</footer>
+<script src="script.js"></script><script src="films.js"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a31bc1c9d81e4dffaa8da933b2d5972a"}'></script>
+</body></html>
